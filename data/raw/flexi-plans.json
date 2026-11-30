@@ -11967,9 +11967,9 @@
         "zh-cn": "汇丰人寿保险（国际）有限公司"
       },
       "plan-date": {
-        "en": "16 April 2025",
-        "zh-hk": "2025年4月16日",
-        "zh-cn": "2025年4月16日"
+        "en": "30 November 2026",
+        "zh-hk": "2026年11月30日",
+        "zh-cn": "2026年11月30日"
       },
       "earliest-plan-date": {
         "en": "20 July 2020",
@@ -11979,7 +11979,7 @@
       "plan-info-certified": [
         {
           "certification-no": "F00049-01-000-03",
-          "product-id": "F00049-01-000-03-001",
+          "product-id": "F00049-01-000-03-002",
           "plan-level": {
             "en": "Bronze level (HKD0 Deductible)",
             "zh-hk": "銅級（0港元自付費）",
@@ -12002,11 +12002,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00049/F00049-01-000-03-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00049-01-000-02-001"
+          "parent-product-id": "F00049-01-000-03-001"
         },
         {
           "certification-no": "F00049-02-000-03",
-          "product-id": "F00049-02-000-03-001",
+          "product-id": "F00049-02-000-03-002",
           "plan-level": {
             "en": "Bronze level (HKD16,000 Deductible)",
             "zh-hk": "銅級（16,000港元自付費）",
@@ -12029,11 +12029,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00049/F00049-02-000-03-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00049-02-000-02-001"
+          "parent-product-id": "F00049-02-000-03-001"
         },
         {
           "certification-no": "F00049-03-000-03",
-          "product-id": "F00049-03-000-03-001",
+          "product-id": "F00049-03-000-03-002",
           "plan-level": {
             "en": "Bronze level (HKD50,000 Deductible)",
             "zh-hk": "銅級（50,000港元自付費）",
@@ -12056,11 +12056,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00049/F00049-03-000-03-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00049-03-000-02-001"
+          "parent-product-id": "F00049-03-000-03-001"
         },
         {
           "certification-no": "F00049-04-000-03",
-          "product-id": "F00049-04-000-03-001",
+          "product-id": "F00049-04-000-03-002",
           "plan-level": {
             "en": "Bronze level (HKD100,000 Deductible)",
             "zh-hk": "銅級（100,000港元自付費）",
@@ -12083,11 +12083,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00049/F00049-04-000-03-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00049-04-000-02-001"
+          "parent-product-id": "F00049-04-000-03-001"
         },
         {
           "certification-no": "F00049-05-000-03",
-          "product-id": "F00049-05-000-03-001",
+          "product-id": "F00049-05-000-03-002",
           "plan-level": {
             "en": "Silver level (HKD0 Deductible)",
             "zh-hk": "銀級（0港元自付費）",
@@ -12110,11 +12110,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00049/F00049-05-000-03-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00049-05-000-02-001"
+          "parent-product-id": "F00049-05-000-03-001"
         },
         {
           "certification-no": "F00049-06-000-03",
-          "product-id": "F00049-06-000-03-001",
+          "product-id": "F00049-06-000-03-002",
           "plan-level": {
             "en": "Silver level (HKD16,000 Deductible)",
             "zh-hk": "銀級（16,000港元自付費）",
@@ -12137,11 +12137,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00049/F00049-06-000-03-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00049-06-000-02-001"
+          "parent-product-id": "F00049-06-000-03-001"
         },
         {
           "certification-no": "F00049-07-000-03",
-          "product-id": "F00049-07-000-03-001",
+          "product-id": "F00049-07-000-03-002",
           "plan-level": {
             "en": "Silver level (HKD50,000 Deductible)",
             "zh-hk": "銀級（50,000港元自付費）",
@@ -12164,11 +12164,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00049/F00049-07-000-03-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00049-07-000-02-001"
+          "parent-product-id": "F00049-07-000-03-001"
         },
         {
           "certification-no": "F00049-08-000-03",
-          "product-id": "F00049-08-000-03-001",
+          "product-id": "F00049-08-000-03-002",
           "plan-level": {
             "en": "Silver level (HKD100,000 Deductible)",
             "zh-hk": "銀級（100,000港元自付費）",
@@ -12191,11 +12191,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00049/F00049-08-000-03-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00049-08-000-02-001"
+          "parent-product-id": "F00049-08-000-03-001"
         },
         {
           "certification-no": "F00049-09-000-03",
-          "product-id": "F00049-09-000-03-001",
+          "product-id": "F00049-09-000-03-002",
           "plan-level": {
             "en": "Gold level (HKD0 Deductible)",
             "zh-hk": "金級（0港元自付費）",
@@ -12218,11 +12218,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00049/F00049-09-000-03-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00049-09-000-02-001"
+          "parent-product-id": "F00049-09-000-03-001"
         },
         {
           "certification-no": "F00049-10-000-03",
-          "product-id": "F00049-10-000-03-001",
+          "product-id": "F00049-10-000-03-002",
           "plan-level": {
             "en": "Gold level (HKD16,000 Deductible)",
             "zh-hk": "金級（16,000港元自付費）",
@@ -12245,11 +12245,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00049/F00049-10-000-03-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00049-10-000-02-001"
+          "parent-product-id": "F00049-10-000-03-001"
         },
         {
           "certification-no": "F00049-11-000-03",
-          "product-id": "F00049-11-000-03-001",
+          "product-id": "F00049-11-000-03-002",
           "plan-level": {
             "en": "Gold level (HKD50,000 Deductible)",
             "zh-hk": "金級（50,000港元自付費）",
@@ -12272,11 +12272,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00049/F00049-11-000-03-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00049-11-000-02-001"
+          "parent-product-id": "F00049-11-000-03-001"
         },
         {
           "certification-no": "F00049-12-000-03",
-          "product-id": "F00049-12-000-03-001",
+          "product-id": "F00049-12-000-03-002",
           "plan-level": {
             "en": "Gold level (HKD100,000 Deductible)",
             "zh-hk": "金級（100,000港元自付費）",
@@ -12299,11 +12299,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00049/F00049-12-000-03-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00049-12-000-02-001"
+          "parent-product-id": "F00049-12-000-03-001"
         },
         {
           "certification-no": "F00049-13-000-03",
-          "product-id": "F00049-13-000-03-001",
+          "product-id": "F00049-13-000-03-002",
           "plan-level": {
             "en": "Diamond level (HKD0 Deductible)",
             "zh-hk": "鑽級（0港元自付費）",
@@ -12326,11 +12326,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00049/F00049-13-000-03-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00049-13-000-02-001"
+          "parent-product-id": "F00049-13-000-03-001"
         },
         {
           "certification-no": "F00049-14-000-03",
-          "product-id": "F00049-14-000-03-001",
+          "product-id": "F00049-14-000-03-002",
           "plan-level": {
             "en": "Diamond level (HKD16,000 Deductible)",
             "zh-hk": "鑽級（16,000港元自付費）",
@@ -12353,11 +12353,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00049/F00049-14-000-03-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00049-14-000-02-001"
+          "parent-product-id": "F00049-14-000-03-001"
         },
         {
           "certification-no": "F00049-15-000-03",
-          "product-id": "F00049-15-000-03-001",
+          "product-id": "F00049-15-000-03-002",
           "plan-level": {
             "en": "Diamond level (HKD50,000 Deductible)",
             "zh-hk": "鑽級（50,000港元自付費）",
@@ -12380,11 +12380,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00049/F00049-15-000-03-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00049-15-000-02-001"
+          "parent-product-id": "F00049-15-000-03-001"
         },
         {
           "certification-no": "F00049-16-000-03",
-          "product-id": "F00049-16-000-03-001",
+          "product-id": "F00049-16-000-03-002",
           "plan-level": {
             "en": "Diamond level (HKD100,000 Deductible)",
             "zh-hk": "鑽級（100,000港元自付費）",
@@ -12407,11 +12407,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00049/F00049-16-000-03-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00049-16-000-02-001"
+          "parent-product-id": "F00049-16-000-03-001"
         },
         {
           "certification-no": "F00049-17-000-01",
-          "product-id": "F00049-17-000-01-001",
+          "product-id": "F00049-17-000-01-002",
           "plan-level": {
             "en": "Platinum level (HKD0 Deductible)",
             "zh-hk": "鉑級（0港元自付費）",
@@ -12434,11 +12434,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00049/F00049-17-000-01-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": ""
+          "parent-product-id": "F00049-17-000-01-001"
         },
         {
           "certification-no": "F00049-18-000-01",
-          "product-id": "F00049-18-000-01-001",
+          "product-id": "F00049-18-000-01-002",
           "plan-level": {
             "en": "Platinum level (HKD16,000 Deductible)",
             "zh-hk": "鉑級（16,000港元自付費）",
@@ -12461,11 +12461,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00049/F00049-18-000-01-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": ""
+          "parent-product-id": "F00049-18-000-01-001"
         },
         {
           "certification-no": "F00049-19-000-01",
-          "product-id": "F00049-19-000-01-001",
+          "product-id": "F00049-19-000-01-002",
           "plan-level": {
             "en": "Platinum level (HKD50,000 Deductible)",
             "zh-hk": "鉑級（50,000港元自付費）",
@@ -12488,11 +12488,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00049/F00049-19-000-01-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": ""
+          "parent-product-id": "F00049-19-000-01-001"
         },
         {
           "certification-no": "F00049-20-000-01",
-          "product-id": "F00049-20-000-01-001",
+          "product-id": "F00049-20-000-01-002",
           "plan-level": {
             "en": "Platinum level (HKD100,000 Deductible)",
             "zh-hk": "鉑級（100,000港元自付費）",
@@ -12515,7 +12515,7 @@
             "zh-cn": "/doc/certifiedplan/fp/F00049/F00049-20-000-01-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": ""
+          "parent-product-id": "F00049-20-000-01-001"
         }
       ],
       "has-other-info": "",
@@ -12553,9 +12553,9 @@
         "zh-cn": "汇丰人寿保险（国际）有限公司"
       },
       "plan-date": {
-        "en": "23 June 2025",
-        "zh-hk": "2025年6月23日",
-        "zh-cn": "2025年6月23日"
+        "en": "30 November 2026",
+        "zh-hk": "2026年11月30日",
+        "zh-cn": "2026年11月30日"
       },
       "earliest-plan-date": {
         "en": "23 June 2025",
@@ -12565,7 +12565,7 @@
       "plan-info-certified": [
         {
           "certification-no": "F00079-01-000-01",
-          "product-id": "F00079-01-000-01-001",
+          "product-id": "F00079-01-000-01-002",
           "plan-level": {
             "en": "One Plan",
             "zh-hk": "進階計劃",
@@ -12588,11 +12588,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00079/F00079-01-000-01-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": ""
+          "parent-product-id": "F00079-01-000-01-001"
         },
         {
           "certification-no": "F00079-01-001-01",
-          "product-id": "F00079-01-001-01-001",
+          "product-id": "F00079-01-001-01-002",
           "plan-level": {
             "en": "One Plan with SMM",
             "zh-hk": "進階計劃連同額外醫療保障",
@@ -12615,7 +12615,7 @@
             "zh-cn": "/doc/certifiedplan/fp/F00079/F00079-01-001-01-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": ""
+          "parent-product-id": "F00079-01-001-01-001"
         }
       ],
       "has-other-info": "",
@@ -12631,7 +12631,7 @@
         "zh-hk": "/doc/certifiedplan/fp/F00079/F00079-Hospital-Definition-c.pdf",
         "zh-cn": "/doc/certifiedplan/fp/F00079/F00079-Hospital-Definition-c.pdf"
       },
-      "has-historical-plan": "",
+      "has-historical-plan": "Y",
       "remarks": {
         "en": "",
         "zh-hk": "",
@@ -12653,9 +12653,9 @@
         "zh-cn": "汇丰人寿保险（国际）有限公司"
       },
       "plan-date": {
-        "en": "22 September 2025",
-        "zh-hk": "2025年9月22日",
-        "zh-cn": "2025年9月22日"
+        "en": "30 November 2026",
+        "zh-hk": "2026年11月30日",
+        "zh-cn": "2026年11月30日"
       },
       "earliest-plan-date": {
         "en": "1 November 2024",
@@ -12665,7 +12665,7 @@
       "plan-info-certified": [
         {
           "certification-no": "F00076-01-000-02",
-          "product-id": "F00076-01-000-02-001",
+          "product-id": "F00076-01-000-02-002",
           "plan-level": {
             "en": "Bronze level (HKD0 Deductible)",
             "zh-hk": "銅級（0港元自付費）",
@@ -12688,11 +12688,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00076/F00076-01-000-02-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00076-01-000-01-001"
+          "parent-product-id": "F00076-01-000-02-001"
         },
         {
           "certification-no": "F00076-02-000-02",
-          "product-id": "F00076-02-000-02-001",
+          "product-id": "F00076-02-000-02-002",
           "plan-level": {
             "en": "Bronze level (HKD16,000 Deductible)",
             "zh-hk": "銅級（16,000港元自付費）",
@@ -12715,11 +12715,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00076/F00076-02-000-02-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00076-02-000-01-001"
+          "parent-product-id": "F00076-02-000-02-001"
         },
         {
           "certification-no": "F00076-03-000-02",
-          "product-id": "F00076-03-000-02-001",
+          "product-id": "F00076-03-000-02-002",
           "plan-level": {
             "en": "Bronze level (HKD50,000 Deductible)",
             "zh-hk": "銅級（50,000港元自付費）",
@@ -12742,11 +12742,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00076/F00076-03-000-02-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00076-03-000-01-001"
+          "parent-product-id": "F00076-03-000-02-001"
         },
         {
           "certification-no": "F00076-04-000-02",
-          "product-id": "F00076-04-000-02-001",
+          "product-id": "F00076-04-000-02-002",
           "plan-level": {
             "en": "Bronze level (HKD100,000 Deductible)",
             "zh-hk": "銅級（100,000港元自付費）",
@@ -12769,11 +12769,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00076/F00076-04-000-02-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00076-04-000-01-001"
+          "parent-product-id": "F00076-04-000-02-001"
         },
         {
           "certification-no": "F00076-05-000-02",
-          "product-id": "F00076-05-000-02-001",
+          "product-id": "F00076-05-000-02-002",
           "plan-level": {
             "en": "Silver level (HKD0 Deductible)",
             "zh-hk": "銀級（0港元自付費）",
@@ -12796,11 +12796,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00076/F00076-05-000-02-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00076-05-000-01-001"
+          "parent-product-id": "F00076-05-000-02-001"
         },
         {
           "certification-no": "F00076-06-000-02",
-          "product-id": "F00076-06-000-02-001",
+          "product-id": "F00076-06-000-02-002",
           "plan-level": {
             "en": "Silver level (HKD16,000 Deductible)",
             "zh-hk": "銀級（16,000港元自付費）",
@@ -12823,11 +12823,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00076/F00076-06-000-02-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00076-06-000-01-001"
+          "parent-product-id": "F00076-06-000-02-001"
         },
         {
           "certification-no": "F00076-07-000-02",
-          "product-id": "F00076-07-000-02-001",
+          "product-id": "F00076-07-000-02-002",
           "plan-level": {
             "en": "Silver level (HKD50,000 Deductible)",
             "zh-hk": "銀級（50,000港元自付費）",
@@ -12850,11 +12850,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00076/F00076-07-000-02-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00076-07-000-01-001"
+          "parent-product-id": "F00076-07-000-02-001"
         },
         {
           "certification-no": "F00076-08-000-02",
-          "product-id": "F00076-08-000-02-001",
+          "product-id": "F00076-08-000-02-002",
           "plan-level": {
             "en": "Silver level (HKD100,000 Deductible)",
             "zh-hk": "銀級（100,000港元自付費）",
@@ -12877,11 +12877,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00076/F00076-08-000-02-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00076-08-000-01-001"
+          "parent-product-id": "F00076-08-000-02-001"
         },
         {
           "certification-no": "F00076-09-000-02",
-          "product-id": "F00076-09-000-02-001",
+          "product-id": "F00076-09-000-02-002",
           "plan-level": {
             "en": "Gold level (HKD0 Deductible)",
             "zh-hk": "金級（0港元自付費）",
@@ -12904,11 +12904,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00076/F00076-09-000-02-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00076-09-000-01-001"
+          "parent-product-id": "F00076-09-000-02-001"
         },
         {
           "certification-no": "F00076-10-000-02",
-          "product-id": "F00076-10-000-02-001",
+          "product-id": "F00076-10-000-02-002",
           "plan-level": {
             "en": "Gold level (HKD16,000 Deductible)",
             "zh-hk": "金級（16,000港元自付費）",
@@ -12931,11 +12931,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00076/F00076-10-000-02-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00076-10-000-01-001"
+          "parent-product-id": "F00076-10-000-02-001"
         },
         {
           "certification-no": "F00076-11-000-02",
-          "product-id": "F00076-11-000-02-001",
+          "product-id": "F00076-11-000-02-002",
           "plan-level": {
             "en": "Gold level (HKD50,000 Deductible)",
             "zh-hk": "金級（50,000港元自付費）",
@@ -12958,11 +12958,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00076/F00076-11-000-02-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00076-11-000-01-001"
+          "parent-product-id": "F00076-11-000-02-001"
         },
         {
           "certification-no": "F00076-12-000-02",
-          "product-id": "F00076-12-000-02-001",
+          "product-id": "F00076-12-000-02-002",
           "plan-level": {
             "en": "Gold level (HKD100,000 Deductible)",
             "zh-hk": "金級（100,000港元自付費）",
@@ -12985,11 +12985,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00076/F00076-12-000-02-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00076-12-000-01-001"
+          "parent-product-id": "F00076-12-000-02-001"
         },
         {
           "certification-no": "F00076-13-000-02",
-          "product-id": "F00076-13-000-02-001",
+          "product-id": "F00076-13-000-02-002",
           "plan-level": {
             "en": "Diamond level (HKD0 Deductible)",
             "zh-hk": "鑽級（0港元自付費）",
@@ -13012,11 +13012,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00076/F00076-13-000-02-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00076-13-000-01-001"
+          "parent-product-id": "F00076-13-000-02-001"
         },
         {
           "certification-no": "F00076-14-000-02",
-          "product-id": "F00076-14-000-02-001",
+          "product-id": "F00076-14-000-02-002",
           "plan-level": {
             "en": "Diamond level (HKD16,000 Deductible)",
             "zh-hk": "鑽級（16,000港元自付費）",
@@ -13039,11 +13039,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00076/F00076-14-000-02-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00076-14-000-01-001"
+          "parent-product-id": "F00076-14-000-02-001"
         },
         {
           "certification-no": "F00076-15-000-02",
-          "product-id": "F00076-15-000-02-001",
+          "product-id": "F00076-15-000-02-002",
           "plan-level": {
             "en": "Diamond level (HKD50,000 Deductible)",
             "zh-hk": "鑽級（50,000港元自付費）",
@@ -13066,11 +13066,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00076/F00076-15-000-02-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00076-15-000-01-001"
+          "parent-product-id": "F00076-15-000-02-001"
         },
         {
           "certification-no": "F00076-16-000-02",
-          "product-id": "F00076-16-000-02-001",
+          "product-id": "F00076-16-000-02-002",
           "plan-level": {
             "en": "Diamond level (HKD100,000 Deductible)",
             "zh-hk": "鑽級（100,000港元自付費）",
@@ -13093,11 +13093,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00076/F00076-16-000-02-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00076-16-000-01-001"
+          "parent-product-id": "F00076-16-000-02-001"
         },
         {
           "certification-no": "F00076-17-000-01",
-          "product-id": "F00076-17-000-01-001",
+          "product-id": "F00076-17-000-01-002",
           "plan-level": {
             "en": "Platinum level (HKD0 Deductible)",
             "zh-hk": "鉑級（0港元自付費）",
@@ -13120,11 +13120,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00076/F00076-17-000-01-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": ""
+          "parent-product-id": "F00076-17-000-01-001"
         },
         {
           "certification-no": "F00076-18-000-01",
-          "product-id": "F00076-18-000-01-001",
+          "product-id": "F00076-18-000-01-002",
           "plan-level": {
             "en": "Platinum level (HKD16,000 Deductible)",
             "zh-hk": "鉑級（16,000港元自付費）",
@@ -13147,11 +13147,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00076/F00076-18-000-01-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": ""
+          "parent-product-id": "F00076-18-000-01-001"
         },
         {
           "certification-no": "F00076-19-000-01",
-          "product-id": "F00076-19-000-01-001",
+          "product-id": "F00076-19-000-01-002",
           "plan-level": {
             "en": "Platinum level (HKD50,000 Deductible)",
             "zh-hk": "鉑級（50,000港元自付費）",
@@ -13174,11 +13174,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00076/F00076-19-000-01-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": ""
+          "parent-product-id": "F00076-19-000-01-001"
         },
         {
           "certification-no": "F00076-20-000-01",
-          "product-id": "F00076-20-000-01-001",
+          "product-id": "F00076-20-000-01-002",
           "plan-level": {
             "en": "Platinum level (HKD100,000 Deductible)",
             "zh-hk": "鉑級（100,000港元自付費）",
@@ -13201,7 +13201,7 @@
             "zh-cn": "/doc/certifiedplan/fp/F00076/F00076-20-000-01-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": ""
+          "parent-product-id": "F00076-20-000-01-001"
         }
       ],
       "has-other-info": "",

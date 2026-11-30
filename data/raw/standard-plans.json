@@ -2100,9 +2100,9 @@
         "zh-cn": "汇丰人寿保险（国际）有限公司"
       },
       "plan-date": {
-        "en": "29 March 2021",
-        "zh-hk": "2021年3月29日",
-        "zh-cn": "2021年3月29日"
+        "en": "30 November 2026",
+        "zh-hk": "2026年11月30日",
+        "zh-cn": "2026年11月30日"
       },
       "earliest-plan-date": {
         "en": "20 July 2020",
@@ -2112,7 +2112,7 @@
       "plan-info-certified": [
         {
           "certification-no": "S00042-01-000-02",
-          "product-id": "S00042-01-000-02-001",
+          "product-id": "S00042-01-000-02-002",
           "plan-level": {
             "en": "Standard Plan",
             "zh-hk": "標準計劃",
@@ -2130,11 +2130,11 @@
             "zh-cn": "标准保费"
           },
           "premium-doc-url": {
-            "en": "/doc/certifiedplan/sp/S00042/S00042-01-000-02-StandardPremium-e.pdf",
-            "zh-hk": "/doc/certifiedplan/sp/S00042/S00042-01-000-02-StandardPremium-c.pdf",
-            "zh-cn": "/doc/certifiedplan/sp/S00042/S00042-01-000-02-StandardPremium-c.pdf"
+            "en": "/doc/certifiedplan/sp/S00042/S00042-01-000-02-StandardPremium-Bilingual.pdf",
+            "zh-hk": "/doc/certifiedplan/sp/S00042/S00042-01-000-02-StandardPremium-Bilingual.pdf",
+            "zh-cn": "/doc/certifiedplan/sp/S00042/S00042-01-000-02-StandardPremium-Bilingual.pdf"
           },
-          "parent-product-id": "S00042-01-000-01-001"
+          "parent-product-id": "S00042-01-000-02-001"
         }
       ],
       "has-other-info": "",
