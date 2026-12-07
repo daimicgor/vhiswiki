@@ -588,9 +588,9 @@
         "zh-cn": "保柏（亚洲）有限公司"
       },
       "plan-date": {
-        "en": "2 March 2026",
-        "zh-hk": "2026年3月2日",
-        "zh-cn": "2026年3月2日"
+        "en": "1 December 2026",
+        "zh-hk": "2026年12月1日",
+        "zh-cn": "2026年12月1日"
       },
       "earliest-plan-date": {
         "en": "1 April 2019",
@@ -600,7 +600,7 @@
       "plan-info-certified": [
         {
           "certification-no": "S00020-01-000-02",
-          "product-id": "S00020-01-000-02-004",
+          "product-id": "S00020-01-000-02-005",
           "plan-level": {
             "en": "Standard Plan",
             "zh-hk": "標準計劃",
@@ -622,7 +622,7 @@
             "zh-hk": "/doc/certifiedplan/sp/S00020/S00020-01-000-02-StandardPremium-Bilingual.pdf",
             "zh-cn": "/doc/certifiedplan/sp/S00020/S00020-01-000-02-StandardPremium-Bilingual.pdf"
           },
-          "parent-product-id": "S00020-01-000-02-003"
+          "parent-product-id": "S00020-01-000-02-004"
         }
       ],
       "has-other-info": "",
@@ -1392,7 +1392,7 @@
       "plan-info-certified": [
         {
           "certification-no": "S00031-01-000-02",
-          "product-id": "S00031-01-000-02-007",
+          "product-id": "S00031-01-000-02-006",
           "plan-level": {
             "en": "Standard Plan",
             "zh-hk": "標準計劃",
@@ -1414,7 +1414,7 @@
             "zh-hk": "/doc/certifiedplan/sp/S00031/S00031-01-000-02-StandardPremium-Bilingual.pdf",
             "zh-cn": "/doc/certifiedplan/sp/S00031/S00031-01-000-02-StandardPremium-Bilingual.pdf"
           },
-          "parent-product-id": "S00031-01-000-02-006"
+          "parent-product-id": "S00031-01-000-02-005"
         }
       ],
       "has-other-info": "",

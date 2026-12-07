@@ -1364,8 +1364,8 @@
           "product-id": "F00081-02-000-01-001",
           "plan-level": {
             "en": "HKD8,800 Deductible",
-            "zh-hk": "8,800 港元自付費",
-            "zh-cn": "8,800 港元自付费"
+            "zh-hk": "8,800港元自付費",
+            "zh-cn": "8,800港元自付费"
           },
           "currency": "HKD",
           "plan-doc-url": {
@@ -1391,8 +1391,8 @@
           "product-id": "F00081-03-000-01-001",
           "plan-level": {
             "en": "HKD18,000 Deductible",
-            "zh-hk": "18,000 港元自付費",
-            "zh-cn": "18,000 港元自付费"
+            "zh-hk": "18,000港元自付費",
+            "zh-cn": "18,000港元自付费"
           },
           "currency": "HKD",
           "plan-doc-url": {
@@ -5514,9 +5514,9 @@
         "zh-cn": "保柏（亚洲）有限公司"
       },
       "plan-date": {
-        "en": "2 March 2026",
-        "zh-hk": "2026年3月2日",
-        "zh-cn": "2026年3月2日"
+        "en": "1 December 2026",
+        "zh-hk": "2026年12月1日",
+        "zh-cn": "2026年12月1日"
       },
       "earliest-plan-date": {
         "en": "3 February 2020",
@@ -5526,7 +5526,7 @@
       "plan-info-certified": [
         {
           "certification-no": "F00040-01-000-05",
-          "product-id": "F00040-01-000-05-002",
+          "product-id": "F00040-01-000-05-003",
           "plan-level": {
             "en": "Advance (HKD0 Deductible)",
             "zh-hk": "智選（0 港元自付費）",
@@ -5549,11 +5549,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00040/F00040-01-000-05-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00040-01-000-05-001"
+          "parent-product-id": "F00040-01-000-05-002"
         },
         {
           "certification-no": "F00040-02-000-05",
-          "product-id": "F00040-02-000-05-002",
+          "product-id": "F00040-02-000-05-003",
           "plan-level": {
             "en": "Advance (HKD12,000 Deductible)",
             "zh-hk": "智選（12,000 港元自付費）",
@@ -5576,11 +5576,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00040/F00040-02-000-05-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00040-02-000-05-001"
+          "parent-product-id": "F00040-02-000-05-002"
         },
         {
           "certification-no": "F00040-03-000-05",
-          "product-id": "F00040-03-000-05-002",
+          "product-id": "F00040-03-000-05-003",
           "plan-level": {
             "en": "Advance (HKD40,000 Deductible)",
             "zh-hk": "智選（40,000 港元自付費）",
@@ -5603,11 +5603,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00040/F00040-03-000-05-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00040-03-000-05-001"
+          "parent-product-id": "F00040-03-000-05-002"
         },
         {
           "certification-no": "F00040-04-000-05",
-          "product-id": "F00040-04-000-05-002",
+          "product-id": "F00040-04-000-05-003",
           "plan-level": {
             "en": "Advance (HKD80,000 Deductible)",
             "zh-hk": "智選（80,000 港元自付費）",
@@ -5630,11 +5630,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00040/F00040-04-000-05-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00040-04-000-05-001"
+          "parent-product-id": "F00040-04-000-05-002"
         },
         {
           "certification-no": "F00040-05-000-05",
-          "product-id": "F00040-05-000-05-002",
+          "product-id": "F00040-05-000-05-003",
           "plan-level": {
             "en": "Deluxe (HKD0 Deductible)",
             "zh-hk": "尊尚（0 港元自付費）",
@@ -5657,11 +5657,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00040/F00040-05-000-05-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00040-05-000-05-001"
+          "parent-product-id": "F00040-05-000-05-002"
         },
         {
           "certification-no": "F00040-06-000-05",
-          "product-id": "F00040-06-000-05-002",
+          "product-id": "F00040-06-000-05-003",
           "plan-level": {
             "en": "Deluxe (HKD12,000 Deductible)",
             "zh-hk": "尊尚（12,000 港元自付費）",
@@ -5684,11 +5684,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00040/F00040-06-000-05-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00040-06-000-05-001"
+          "parent-product-id": "F00040-06-000-05-002"
         },
         {
           "certification-no": "F00040-07-000-05",
-          "product-id": "F00040-07-000-05-002",
+          "product-id": "F00040-07-000-05-003",
           "plan-level": {
             "en": "Deluxe (HKD40,000 Deductible)",
             "zh-hk": "尊尚（40,000 港元自付費）",
@@ -5711,11 +5711,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00040/F00040-07-000-05-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00040-07-000-05-001"
+          "parent-product-id": "F00040-07-000-05-002"
         },
         {
           "certification-no": "F00040-08-000-05",
-          "product-id": "F00040-08-000-05-002",
+          "product-id": "F00040-08-000-05-003",
           "plan-level": {
             "en": "Deluxe (HKD80,000 Deductible)",
             "zh-hk": "尊尚（80,000 港元自付費）",
@@ -5738,11 +5738,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00040/F00040-08-000-05-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00040-08-000-05-001"
+          "parent-product-id": "F00040-08-000-05-002"
         },
         {
           "certification-no": "F00040-09-000-03",
-          "product-id": "F00040-09-000-03-002",
+          "product-id": "F00040-09-000-03-003",
           "plan-level": {
             "en": "Advance Pro (HKD0 Deductible)",
             "zh-hk": "倍智選（0 港元自付費）",
@@ -5765,11 +5765,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00040/F00040-09-000-03-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00040-09-000-03-001"
+          "parent-product-id": "F00040-09-000-03-002"
         },
         {
           "certification-no": "F00040-10-000-03",
-          "product-id": "F00040-10-000-03-002",
+          "product-id": "F00040-10-000-03-003",
           "plan-level": {
             "en": "Advance Pro (HKD12,000 Deductible)",
             "zh-hk": "倍智選（12,000 港元自付費）",
@@ -5792,11 +5792,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00040/F00040-10-000-03-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00040-10-000-03-001"
+          "parent-product-id": "F00040-10-000-03-002"
         },
         {
           "certification-no": "F00040-11-000-03",
-          "product-id": "F00040-11-000-03-002",
+          "product-id": "F00040-11-000-03-003",
           "plan-level": {
             "en": "Advance Pro (HKD40,000 Deductible)",
             "zh-hk": "倍智選（40,000 港元自付費）",
@@ -5819,11 +5819,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00040/F00040-11-000-03-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00040-11-000-03-001"
+          "parent-product-id": "F00040-11-000-03-002"
         },
         {
           "certification-no": "F00040-12-000-03",
-          "product-id": "F00040-12-000-03-002",
+          "product-id": "F00040-12-000-03-003",
           "plan-level": {
             "en": "Advance Pro (HKD80,000 Deductible)",
             "zh-hk": "倍智選（80,000 港元自付費）",
@@ -5846,11 +5846,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00040/F00040-12-000-03-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00040-12-000-03-001"
+          "parent-product-id": "F00040-12-000-03-002"
         },
         {
           "certification-no": "F00040-13-000-03",
-          "product-id": "F00040-13-000-03-002",
+          "product-id": "F00040-13-000-03-003",
           "plan-level": {
             "en": "Deluxe Pro (HKD0 Deductible)",
             "zh-hk": "倍尊尚（0 港元自付費）",
@@ -5873,11 +5873,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00040/F00040-13-000-03-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00040-13-000-03-001"
+          "parent-product-id": "F00040-13-000-03-002"
         },
         {
           "certification-no": "F00040-14-000-03",
-          "product-id": "F00040-14-000-03-002",
+          "product-id": "F00040-14-000-03-003",
           "plan-level": {
             "en": "Deluxe Pro (HKD12,000 Deductible)",
             "zh-hk": "倍尊尚（12,000 港元自付費）",
@@ -5900,11 +5900,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00040/F00040-14-000-03-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00040-14-000-03-001"
+          "parent-product-id": "F00040-14-000-03-002"
         },
         {
           "certification-no": "F00040-15-000-03",
-          "product-id": "F00040-15-000-03-002",
+          "product-id": "F00040-15-000-03-003",
           "plan-level": {
             "en": "Deluxe Pro (HKD40,000 Deductible)",
             "zh-hk": "倍尊尚（40,000 港元自付費）",
@@ -5927,11 +5927,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00040/F00040-15-000-03-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00040-15-000-03-001"
+          "parent-product-id": "F00040-15-000-03-002"
         },
         {
           "certification-no": "F00040-16-000-03",
-          "product-id": "F00040-16-000-03-002",
+          "product-id": "F00040-16-000-03-003",
           "plan-level": {
             "en": "Deluxe Pro (HKD80,000 Deductible)",
             "zh-hk": "倍尊尚（80,000 港元自付費）",
@@ -5954,11 +5954,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00040/F00040-16-000-03-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00040-16-000-03-001"
+          "parent-product-id": "F00040-16-000-03-002"
         },
         {
           "certification-no": "F00040-17-000-02",
-          "product-id": "F00040-17-000-02-002",
+          "product-id": "F00040-17-000-02-003",
           "plan-level": {
             "en": "Core (HKD0 Deductible)",
             "zh-hk": "精選（0 港元自付費）",
@@ -5981,11 +5981,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00040/F00040-17-000-02-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00040-17-000-02-001"
+          "parent-product-id": "F00040-17-000-02-002"
         },
         {
           "certification-no": "F00040-18-000-02",
-          "product-id": "F00040-18-000-02-002",
+          "product-id": "F00040-18-000-02-003",
           "plan-level": {
             "en": "Core (HKD15,000 Deductible)",
             "zh-hk": "精選（15,000 港元自付費）",
@@ -6008,11 +6008,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00040/F00040-18-000-02-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00040-18-000-02-001"
+          "parent-product-id": "F00040-18-000-02-002"
         },
         {
           "certification-no": "F00040-19-000-02",
-          "product-id": "F00040-19-000-02-002",
+          "product-id": "F00040-19-000-02-003",
           "plan-level": {
             "en": "Core (HKD50,000 Deductible)",
             "zh-hk": "精選（50,000 港元自付費）",
@@ -6035,11 +6035,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00040/F00040-19-000-02-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00040-19-000-02-001"
+          "parent-product-id": "F00040-19-000-02-002"
         },
         {
           "certification-no": "F00040-20-000-02",
-          "product-id": "F00040-20-000-02-002",
+          "product-id": "F00040-20-000-02-003",
           "plan-level": {
             "en": "Core (HKD80,000 Deductible)",
             "zh-hk": "精選（80,000 港元自付費）",
@@ -6062,11 +6062,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00040/F00040-20-000-02-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00040-20-000-02-001"
+          "parent-product-id": "F00040-20-000-02-002"
         },
         {
           "certification-no": "F00040-21-000-02",
-          "product-id": "F00040-21-000-02-002",
+          "product-id": "F00040-21-000-02-003",
           "plan-level": {
             "en": "Core Pro (HKD0 Deductible)",
             "zh-hk": "倍精選（0 港元自付費）",
@@ -6089,11 +6089,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00040/F00040-21-000-02-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00040-21-000-02-001"
+          "parent-product-id": "F00040-21-000-02-002"
         },
         {
           "certification-no": "F00040-22-000-02",
-          "product-id": "F00040-22-000-02-002",
+          "product-id": "F00040-22-000-02-003",
           "plan-level": {
             "en": "Core Pro (HKD15,000 Deductible)",
             "zh-hk": "倍精選（15,000 港元自付費）",
@@ -6116,11 +6116,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00040/F00040-22-000-02-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00040-22-000-02-001"
+          "parent-product-id": "F00040-22-000-02-002"
         },
         {
           "certification-no": "F00040-23-000-02",
-          "product-id": "F00040-23-000-02-002",
+          "product-id": "F00040-23-000-02-003",
           "plan-level": {
             "en": "Core Pro (HKD50,000 Deductible)",
             "zh-hk": "倍精選（50,000 港元自付費）",
@@ -6143,11 +6143,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00040/F00040-23-000-02-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00040-23-000-02-001"
+          "parent-product-id": "F00040-23-000-02-002"
         },
         {
           "certification-no": "F00040-24-000-02",
-          "product-id": "F00040-24-000-02-002",
+          "product-id": "F00040-24-000-02-003",
           "plan-level": {
             "en": "Core Pro (HKD80,000 Deductible)",
             "zh-hk": "倍精選（80,000 港元自付費）",
@@ -6170,7 +6170,7 @@
             "zh-cn": "/doc/certifiedplan/fp/F00040/F00040-24-000-02-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00040-24-000-02-001"
+          "parent-product-id": "F00040-24-000-02-002"
         }
       ],
       "has-other-info": "",
@@ -6208,9 +6208,9 @@
         "zh-cn": "保柏（亚洲）有限公司"
       },
       "plan-date": {
-        "en": "2 March 2026",
-        "zh-hk": "2026年3月2日",
-        "zh-cn": "2026年3月2日"
+        "en": "1 December 2026",
+        "zh-hk": "2026年12月1日",
+        "zh-cn": "2026年12月1日"
       },
       "earliest-plan-date": {
         "en": "24 May 2019",
@@ -6220,7 +6220,7 @@
       "plan-info-certified": [
         {
           "certification-no": "F00029-01-000-06",
-          "product-id": "F00029-01-000-06-002",
+          "product-id": "F00029-01-000-06-003",
           "plan-level": {
             "en": "Standard",
             "zh-hk": "基本",
@@ -6243,11 +6243,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00029/F00029-01-000-06-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00029-01-000-06-001"
+          "parent-product-id": "F00029-01-000-06-002"
         },
         {
           "certification-no": "F00029-01-001-06",
-          "product-id": "F00029-01-001-06-002",
+          "product-id": "F00029-01-001-06-003",
           "plan-level": {
             "en": "Standard Plus",
             "zh-hk": "升級基本",
@@ -6270,11 +6270,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00029/F00029-01-001-06-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00029-01-001-06-001"
+          "parent-product-id": "F00029-01-001-06-002"
         },
         {
           "certification-no": "F00029-02-000-06",
-          "product-id": "F00029-02-000-06-002",
+          "product-id": "F00029-02-000-06-003",
           "plan-level": {
             "en": "Advance",
             "zh-hk": "智選",
@@ -6297,11 +6297,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00029/F00029-02-000-06-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00029-02-000-06-001"
+          "parent-product-id": "F00029-02-000-06-002"
         },
         {
           "certification-no": "F00029-02-001-06",
-          "product-id": "F00029-02-001-06-002",
+          "product-id": "F00029-02-001-06-003",
           "plan-level": {
             "en": "Advance Plus",
             "zh-hk": "升級智選",
@@ -6324,11 +6324,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00029/F00029-02-001-06-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00029-02-001-06-001"
+          "parent-product-id": "F00029-02-001-06-002"
         },
         {
           "certification-no": "F00029-03-000-06",
-          "product-id": "F00029-03-000-06-002",
+          "product-id": "F00029-03-000-06-003",
           "plan-level": {
             "en": "Deluxe",
             "zh-hk": "尊尚",
@@ -6351,11 +6351,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00029/F00029-03-000-06-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00029-03-000-06-001"
+          "parent-product-id": "F00029-03-000-06-002"
         },
         {
           "certification-no": "F00029-03-001-06",
-          "product-id": "F00029-03-001-06-002",
+          "product-id": "F00029-03-001-06-003",
           "plan-level": {
             "en": "Deluxe Plus",
             "zh-hk": "升級尊尚",
@@ -6378,7 +6378,7 @@
             "zh-cn": "/doc/certifiedplan/fp/F00029/F00029-03-001-06-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00029-03-001-06-001"
+          "parent-product-id": "F00029-03-001-06-002"
         }
       ],
       "has-other-info": "",
@@ -6416,9 +6416,9 @@
         "zh-cn": "保柏（亚洲）有限公司"
       },
       "plan-date": {
-        "en": "2 March 2026",
-        "zh-hk": "2026年3月2日",
-        "zh-cn": "2026年3月2日"
+        "en": "1 December 2026",
+        "zh-hk": "2026年12月1日",
+        "zh-cn": "2026年12月1日"
       },
       "earliest-plan-date": {
         "en": "19 August 2019",
@@ -6428,7 +6428,7 @@
       "plan-info-certified": [
         {
           "certification-no": "F00035-01-000-05",
-          "product-id": "F00035-01-000-05-002",
+          "product-id": "F00035-01-000-05-003",
           "plan-level": {
             "en": "Prime - HKD0 Deductible",
             "zh-hk": "（卓越）0 港元自付費",
@@ -6451,11 +6451,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00035/F00035-01-000-05-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "Y",
-          "parent-product-id": "F00035-01-000-05-001"
+          "parent-product-id": "F00035-01-000-05-002"
         },
         {
           "certification-no": "F00035-02-000-05",
-          "product-id": "F00035-02-000-05-002",
+          "product-id": "F00035-02-000-05-003",
           "plan-level": {
             "en": "Prime - HKD12,000 Deductible",
             "zh-hk": "（卓越）12,000 港元自付費",
@@ -6478,11 +6478,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00035/F00035-02-000-05-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "Y",
-          "parent-product-id": "F00035-02-000-05-001"
+          "parent-product-id": "F00035-02-000-05-002"
         },
         {
           "certification-no": "F00035-03-000-05",
-          "product-id": "F00035-03-000-05-002",
+          "product-id": "F00035-03-000-05-003",
           "plan-level": {
             "en": "Prime - HKD40,000 Deductible",
             "zh-hk": "（卓越）40,000 港元自付費",
@@ -6505,11 +6505,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00035/F00035-03-000-05-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "Y",
-          "parent-product-id": "F00035-03-000-05-001"
+          "parent-product-id": "F00035-03-000-05-002"
         },
         {
           "certification-no": "F00035-04-000-05",
-          "product-id": "F00035-04-000-05-002",
+          "product-id": "F00035-04-000-05-003",
           "plan-level": {
             "en": "Prime - HKD80,000 Deductible",
             "zh-hk": "（卓越）80,000 港元自付費",
@@ -6532,11 +6532,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00035/F00035-04-000-05-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "Y",
-          "parent-product-id": "F00035-04-000-05-001"
+          "parent-product-id": "F00035-04-000-05-002"
         },
         {
           "certification-no": "F00035-05-000-01",
-          "product-id": "F00035-05-000-01-002",
+          "product-id": "F00035-05-000-01-003",
           "plan-level": {
             "en": "Signature - HKD0 Deductible",
             "zh-hk": "（至臻）0 港元自付費",
@@ -6559,11 +6559,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00035/F00035-05-000-01-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00035-05-000-01-001"
+          "parent-product-id": "F00035-05-000-01-002"
         },
         {
           "certification-no": "F00035-06-000-01",
-          "product-id": "F00035-06-000-01-002",
+          "product-id": "F00035-06-000-01-003",
           "plan-level": {
             "en": "Signature - HKD12,000 Deductible",
             "zh-hk": "（至臻）12,000 港元自付費",
@@ -6586,11 +6586,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00035/F00035-06-000-01-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00035-06-000-01-001"
+          "parent-product-id": "F00035-06-000-01-002"
         },
         {
           "certification-no": "F00035-07-000-01",
-          "product-id": "F00035-07-000-01-002",
+          "product-id": "F00035-07-000-01-003",
           "plan-level": {
             "en": "Signature - HKD40,000 Deductible",
             "zh-hk": "（至臻）40,000 港元自付費",
@@ -6613,11 +6613,11 @@
             "zh-cn": "/doc/certifiedplan/fp/F00035/F00035-07-000-01-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00035-07-000-01-001"
+          "parent-product-id": "F00035-07-000-01-002"
         },
         {
           "certification-no": "F00035-08-000-01",
-          "product-id": "F00035-08-000-01-002",
+          "product-id": "F00035-08-000-01-003",
           "plan-level": {
             "en": "Signature - HKD80,000 Deductible",
             "zh-hk": "（至臻）80,000 港元自付費",
@@ -6640,7 +6640,7 @@
             "zh-cn": "/doc/certifiedplan/fp/F00035/F00035-08-000-01-StandardPremium-Bilingual.pdf"
           },
           "renewal-only": "",
-          "parent-product-id": "F00035-08-000-01-001"
+          "parent-product-id": "F00035-08-000-01-002"
         }
       ],
       "has-other-info": "",
@@ -7492,7 +7492,7 @@
     },
     {
       "plan-name": {
-        "en": "\"ChampCare\" Medical Insurance Plan",
+        "en": "''ChampCare'' Medical Insurance Plan",
         "zh-hk": "「逸康保」醫療保障計劃",
         "zh-cn": "「逸康保」医疗保障计划"
       },
@@ -8731,33 +8731,6 @@
           "parent-product-id": "F00027-07-001-03-003"
         },
         {
-          "certification-no": "F00027-08-001-03",
-          "product-id": "F00027-08-001-03-004",
-          "plan-level": {
-            "en": "Private with Top-up benefit (USD)",
-            "zh-hk": "私家及附加額外保障(美元)",
-            "zh-cn": "私家及附加额外保障(美元)"
-          },
-          "currency": "USD",
-          "plan-doc-url": {
-            "en": "/doc/certifiedplan/fp/F00027/F00027-08-001-03-PlanDoc-e.pdf",
-            "zh-hk": "/doc/certifiedplan/fp/F00027/F00027-08-001-03-PlanDoc-c.pdf",
-            "zh-cn": "/doc/certifiedplan/fp/F00027/F00027-08-001-03-PlanDoc-c.pdf"
-          },
-          "premium": {
-            "en": "Standard Premium",
-            "zh-hk": "標準保費",
-            "zh-cn": "标准保费"
-          },
-          "premium-doc-url": {
-            "en": "/doc/certifiedplan/fp/F00027/F00027-08-001-03-StandardPremium-Bilingual.pdf",
-            "zh-hk": "/doc/certifiedplan/fp/F00027/F00027-08-001-03-StandardPremium-Bilingual.pdf",
-            "zh-cn": "/doc/certifiedplan/fp/F00027/F00027-08-001-03-StandardPremium-Bilingual.pdf"
-          },
-          "renewal-only": "",
-          "parent-product-id": "F00027-08-001-03-003"
-        },
-        {
           "certification-no": "F00027-08-000-03",
           "product-id": "F00027-08-000-03-004",
           "plan-level": {
@@ -8783,6 +8756,33 @@
           },
           "renewal-only": "",
           "parent-product-id": "F00027-08-000-03-003"
+        },
+        {
+          "certification-no": "F00027-08-001-03",
+          "product-id": "F00027-08-001-03-004",
+          "plan-level": {
+            "en": "Private with Top-up benefit (USD)",
+            "zh-hk": "私家及附加額外保障(美元)",
+            "zh-cn": "私家及附加额外保障(美元)"
+          },
+          "currency": "USD",
+          "plan-doc-url": {
+            "en": "/doc/certifiedplan/fp/F00027/F00027-08-001-03-PlanDoc-e.pdf",
+            "zh-hk": "/doc/certifiedplan/fp/F00027/F00027-08-001-03-PlanDoc-c.pdf",
+            "zh-cn": "/doc/certifiedplan/fp/F00027/F00027-08-001-03-PlanDoc-c.pdf"
+          },
+          "premium": {
+            "en": "Standard Premium",
+            "zh-hk": "標準保費",
+            "zh-cn": "标准保费"
+          },
+          "premium-doc-url": {
+            "en": "/doc/certifiedplan/fp/F00027/F00027-08-001-03-StandardPremium-Bilingual.pdf",
+            "zh-hk": "/doc/certifiedplan/fp/F00027/F00027-08-001-03-StandardPremium-Bilingual.pdf",
+            "zh-cn": "/doc/certifiedplan/fp/F00027/F00027-08-001-03-StandardPremium-Bilingual.pdf"
+          },
+          "renewal-only": "",
+          "parent-product-id": "F00027-08-001-03-003"
         }
       ],
       "has-other-info": "",
